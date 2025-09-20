@@ -1,4 +1,4 @@
-# Movie Search App
+# Buscardor de peliculas
 
 ## Descripción
 Aplicación web para buscar películas, ver detalles y obtener recomendaciones similares. Incluye optimizaciones de rendimiento con imágenes procesadas por `next/image`, caché en las rutas API y cancelación de peticiones para una experiencia fluida.
